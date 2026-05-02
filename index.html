@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karachi Grill | Authentic Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <a class="brand" href="#home">Karachi Grill</a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <h1>Welcome to Karachi Grill</h1>
+          <p>Authentic flavors. Unforgettable experience.</p>
+          <a href="#contact" class="btn">Reserve a Table</a>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container">
+          <h2>About Us</h2>
+          <p>
+            Karachi Grill brings the rich culinary heritage of South Asia to
+            your table with a modern dining touch. Our chefs use carefully
+            selected spices, fresh ingredients, and time-honored recipes to
+            create every dish with heart.
+          </p>
+          <p>
+            From family dinners to special celebrations, we offer warm
+            hospitality and bold flavors that keep guests coming back.
+          </p>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu">
+        <div class="container">
+          <h2>Our Menu</h2>
+          <div class="menu-grid">
+            <article class="food-card">
+              <h3>Chicken Biryani</h3>
+              <p>Fragrant basmati rice layered with spiced chicken and herbs.</p>
+              <span class="price">$14</span>
+            </article>
+            <article class="food-card">
+              <h3>Seekh Kebab Platter</h3>
+              <p>Char-grilled minced meat skewers served with mint chutney.</p>
+              <span class="price">$12</span>
+            </article>
+            <article class="food-card">
+              <h3>Butter Chicken</h3>
+              <p>Slow-cooked chicken in creamy tomato gravy with warm naan.</p>
+              <span class="price">$15</span>
+            </article>
+            <article class="food-card">
+              <h3>Karahi Gosht</h3>
+              <p>Traditional wok-cooked mutton in rich, aromatic masala.</p>
+              <span class="price">$18</span>
+            </article>
+            <article class="food-card">
+              <h3>Paneer Tikka</h3>
+              <p>Smoky marinated cottage cheese cubes grilled to perfection.</p>
+              <span class="price">$11</span>
+            </article>
+            <article class="food-card">
+              <h3>Falooda Delight</h3>
+              <p>Rose-infused dessert with vermicelli, basil seeds, and cream.</p>
+              <span class="price">$8</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2>Contact Us</h2>
+          <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify>
+            <input type="hidden" name="form-name" value="contact" />
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Karachi Grill. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
